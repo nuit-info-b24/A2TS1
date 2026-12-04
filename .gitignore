@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+ENV/
+backend/run/
+
+# Environment variables and generated application data
+.env
+.env.*
+!.env.example
+backend/compare_cache.json
+backend/compare_cache.tmp
+
+# Node
+node_modules/
+frontend/dist/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
